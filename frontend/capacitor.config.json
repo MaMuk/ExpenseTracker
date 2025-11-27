@@ -1,0 +1,12 @@
+{
+  "appId": "at.melmuk.expensetracker",
+  "appName": "Expense Tracker",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true,
+    "allowNavigation": [
+      "*"
+    ]
+  }
+}
